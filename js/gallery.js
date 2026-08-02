@@ -105,20 +105,16 @@
     if (lbSwatch) lbSwatch.style.background = f.swatch || "#999";
     if (lbPigmentCode) lbPigmentCode.textContent = f.pigment || "";
 
-    // Elkelt festménynél a gomb szövege módosul, de az űrlap elérhető marad
+    // Elkelt festménynél a gomb szövege módosul; minden érdeklődés Instagramra vezet
     lbInquire.textContent = f.statusz === "elkelt"
-      ? "Hasonlót szeretnék"
-      : "Érdeklődöm / Megrendelem";
+      ? "Hasonlót kérek Instagramon"
+      : "Érdeklődöm Instagramon";
 
     lbInquire.onclick = function () {
       closeLightbox();
-      if (window.prefillPainting) window.prefillPainting(f.cim);
-      const target = document.getElementById("kapcsolat");
-      if (target) target.scrollIntoView({ behavior: "smooth" });
-      setTimeout(function () {
-        const nameField = document.getElementById("name");
-        if (nameField) nameField.focus();
-      }, 600);
+      if (typeof MUVESZ !== "undefined" && MUVESZ.instagram) {
+        window.open(MUVESZ.instagram, "_blank", "noopener");
+      }
     };
 
     lb.classList.add("is-open");

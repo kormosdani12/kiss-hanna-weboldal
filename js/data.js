@@ -2,8 +2,8 @@
    ADATOK — ezt a fájlt szerkeszd új tartalomhoz!
    ---------------------------------------------------------
    Új festmény hozzáadása: másolj egy objektumot a FESTMENYEK
-   tömbben, és töltsd ki a mezőket. A galéria, a lightbox és a
-   kapcsolati űrlap legördülője automatikusan frissül.
+   tömbben, és töltsd ki a mezőket. A galéria és a lightbox
+   automatikusan frissül.
 
    A `swatch` és `pigment` mezők a festmény domináns színét és egy
    Colour Index-stílusú pigmentkódot adnak meg — ez jeleníti meg a
@@ -31,11 +31,8 @@ const MUVESZ = {
     { szam: "100%", label: "kézzel festett, egyedi darab" }
   ],
 
-  // Elérhetőségek (FIKTÍV DEMO-ADAT — cseréld a valósra)
-  email: "hello@kisshanna.hu",
-  telefon: "+36 30 123 4567",
-  instagram: "https://instagram.com/",
-  facebook: "https://facebook.com/",
+  // Kapcsolat: minden érdeklődés Instagramon keresztül fut
+  instagram: "https://www.instagram.com/hanna.kiss_000/",
 
   // Hero festmény: egy festmény id-ja a FESTMENYEK közül
   // (portré-arányú képet érdemes választani, hogy a magas hero-keretben

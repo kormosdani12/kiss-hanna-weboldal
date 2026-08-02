@@ -42,7 +42,7 @@
       <nav class="nav__menu" id="navMenu" aria-label="Fő navigáció">
         <a href="#rolam" class="nav__link nav__link--rolam"><span class="nav__link-swatch"></span> Rólam</a>
         <a href="#galeria" class="nav__link nav__link--galeria"><span class="nav__link-swatch"></span> Galéria</a>
-        <a href="#kapcsolat" class="nav__link nav__link--kapcsolat"><span class="nav__link-swatch"></span> Kapcsolat</a>
+        <a href="https://www.instagram.com/hanna.kiss_000/" target="_blank" rel="noopener" class="nav__link nav__link--kapcsolat" data-ig-link><span class="nav__link-swatch"></span> Instagram</a>
       </nav>
     </div>
   </header>
@@ -58,7 +58,7 @@
             <p class="hero__motto" id="heroMotto">A csend és a fény festője — ahol a szín érzelemmé válik.</p>
             <div class="hero__actions">
               <a href="#galeria" class="btn btn--primary btn--magnetic">Galéria felfedezése</a>
-              <a href="#kapcsolat" class="btn btn--text">Ingyenes konzultáció</a>
+              <a href="https://www.instagram.com/hanna.kiss_000/" target="_blank" rel="noopener" class="btn btn--text" data-ig-link>Írj Instagramon</a>
             </div>
             <ul class="hero__stats reveal" id="heroStats" aria-label="Számokban"></ul>
           </div>
@@ -161,7 +161,7 @@
             tökéletes, személyre szabott ajándék valakinek, aki mindent megérdemel.
             Egyedi megrendelésre készülnek majd, hamarosan elérhetők lesznek.
           </p>
-          <a href="#kapcsolat" class="link-arrow reveal">Jelezd előre az érdeklődésed</a>
+          <a href="https://www.instagram.com/hanna.kiss_000/" target="_blank" rel="noopener" class="link-arrow reveal" data-ig-link>Jelezd Instagramon az érdeklődésed</a>
         </div>
       </div>
     </section>
@@ -178,61 +178,23 @@
     <!-- ============ KAPCSOLAT ============ -->
     <section class="contact" id="kapcsolat">
       <div class="container contact__inner">
-        <div class="contact__intro">
-          <span class="pigment-chip pigment-chip--light reveal"><span class="pigment-chip__swatch" style="background:#B5502E"></span><span class="pigment-chip__code">PR101 · Üzenet</span></span>
-          <p class="section__eyebrow reveal">Kapcsolat</p>
-          <h2 class="section__title reveal">Vigyél haza egy<br /><em>eredeti darabot.</em></h2>
-          <p class="contact__lead reveal">
-            Megtetszett egy festmény, vagy egyedi alkotást szeretnél? Írj nekem
-            bátran — személyesen válaszolok, és segítek megtalálni a tökéletes
-            darabot az otthonodba.
-          </p>
-          <ul class="contact__trust reveal">
-            <li>Válasz 24 órán belül</li>
-            <li>Aláírt eredetiségigazolással</li>
-            <li>Ingyenes konzultáció egyedi mérethez</li>
-          </ul>
-          <ul class="contact__details reveal" id="contactDetails">
-            <!-- e-mail / telefon JS-ből -->
-          </ul>
-        </div>
-
-        <form class="contact__form reveal" id="contactForm" novalidate>
-          <div class="field">
-            <label for="name">Név <span aria-hidden="true">*</span></label>
-            <input type="text" id="name" name="name" autocomplete="name" placeholder="A neved" required />
-            <small class="field__error" data-error-for="name"></small>
-          </div>
-
-          <div class="field">
-            <label for="email">E-mail <span aria-hidden="true">*</span></label>
-            <input type="email" id="email" name="email" autocomplete="email" placeholder="pelda@email.hu" required />
-            <small class="field__error" data-error-for="email"></small>
-          </div>
-
-          <div class="field">
-            <label for="phone">Telefonszám <span class="field__opt">(opcionális)</span></label>
-            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+36 …" />
-            <small class="field__error" data-error-for="phone"></small>
-          </div>
-
-          <div class="field">
-            <label for="painting">Festmény <span class="field__opt">(nem kötelező kiválasztani)</span></label>
-            <select id="painting" name="painting">
-              <option value="">— Általános érdeklődés —</option>
-              <!-- opciók JS-ből -->
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="message">Üzenet <span aria-hidden="true">*</span></label>
-            <textarea id="message" name="message" rows="4" placeholder="Néhány sor arról, mi érdekel…" required></textarea>
-            <small class="field__error" data-error-for="message"></small>
-          </div>
-
-          <button type="submit" class="btn btn--light btn--block" id="submitBtn">Üzenet küldése</button>
-          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
-        </form>
+        <span class="pigment-chip pigment-chip--light reveal"><span class="pigment-chip__swatch" style="background:#B5502E"></span><span class="pigment-chip__code">PR101 · Üzenet</span></span>
+        <p class="section__eyebrow reveal">Kapcsolat</p>
+        <h2 class="section__title reveal">Vigyél haza egy<br /><em>eredeti darabot.</em></h2>
+        <p class="contact__lead reveal">
+          Megtetszett egy festmény, vagy egyedi alkotást szeretnél? Írj bátran
+          Instagramon — személyesen válaszolok, és segítek megtalálni a
+          tökéletes darabot az otthonodba.
+        </p>
+        <a href="https://www.instagram.com/hanna.kiss_000/" target="_blank" rel="noopener" class="btn btn--light btn--instagram reveal" data-ig-link>
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          Írj Instagramon
+        </a>
+        <ul class="contact__trust reveal">
+          <li>Válasz általában 24 órán belül</li>
+          <li>Aláírt eredetiségigazolással</li>
+          <li>Ingyenes konzultáció egyedi mérethez</li>
+        </ul>
       </div>
     </section>
   </main>
@@ -276,13 +238,10 @@
           <div><dt>Év</dt><dd id="lbYear"></dd></div>
           <div><dt>Ár</dt><dd id="lbPrice">Ár egyeztetés szerint</dd></div>
         </dl>
-        <button class="btn btn--primary btn--block" id="lbInquire">Érdeklődöm / Megrendelem</button>
+        <button class="btn btn--primary btn--block" id="lbInquire">Érdeklődöm Instagramon</button>
       </div>
     </div>
   </div>
-
-  <!-- EmailJS SDK (CDN) -->
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
   <!-- App scriptek — a main.js előbb fut, mint a gallery.js, mert a
        galéria-kártyák a window.attachTilt / window.observeReveals
@@ -290,6 +249,5 @@
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
   <script src="js/gallery.js"></script>
-  <script src="js/form.js"></script>
 </body>
 </html>

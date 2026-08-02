@@ -58,11 +58,6 @@
     const el = document.getElementById(id);
     if (el && text != null) el.textContent = text;
   }
-  function detailItem(icon, html) {
-    const li = document.createElement("li");
-    li.innerHTML = icon + "<span>" + html + "</span>";
-    return li;
-  }
   function socialLink(href, label, icon) {
     const li = document.createElement("li");
     li.innerHTML = '<a href="' + href + '" target="_blank" rel="noopener" aria-label="' + label + '">' + icon + "</a>";
@@ -70,17 +65,8 @@
   }
 
   /* ---------- SVG ikonok ---------- */
-  function mailIcon() {
-    return '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>';
-  }
-  function phoneIcon() {
-    return '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2Z"/></svg>';
-  }
   function instagramIcon() {
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>';
-  }
-  function facebookIcon() {
-    return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3l.5-3H14V4.5c0-.9.3-1.5 1.6-1.5H17V.3A21 21 0 0 0 14.7 0C12.3 0 10.6 1.5 10.6 4.1V6H8v3h2.6v9H14Z"/></svg>';
   }
 
   /* ---------- Tartalom a data.js-ből ---------- */
@@ -117,26 +103,19 @@
       });
     }
 
-    // Kapcsolat elérhetőségek
-    const details = document.getElementById("contactDetails");
-    if (details) {
-      details.innerHTML = "";
-      if (MUVESZ.email) {
-        details.appendChild(detailItem(mailIcon(),
-          '<a href="mailto:' + MUVESZ.email + '">' + MUVESZ.email + "</a>"));
-      }
-      if (MUVESZ.telefon) {
-        details.appendChild(detailItem(phoneIcon(),
-          '<a href="tel:' + MUVESZ.telefon.replace(/\s/g, "") + '">' + MUVESZ.telefon + "</a>"));
-      }
+    // Minden "kapcsolat" CTA (nav, hero, kerámia teaser, kapcsolat gomb)
+    // ugyanarra az Instagram-profilra mutat — egy helyről vezérelve.
+    if (MUVESZ.instagram) {
+      document.querySelectorAll("[data-ig-link]").forEach(function (el) {
+        el.href = MUVESZ.instagram;
+      });
     }
 
-    // Footer közösségi linkek
+    // Footer közösségi link
     const social = document.getElementById("footerSocial");
     if (social) {
       social.innerHTML = "";
       if (MUVESZ.instagram) social.appendChild(socialLink(MUVESZ.instagram, "Instagram", instagramIcon()));
-      if (MUVESZ.facebook) social.appendChild(socialLink(MUVESZ.facebook, "Facebook", facebookIcon()));
     }
   }
 
