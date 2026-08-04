@@ -19,10 +19,9 @@ const MUVESZ = {
   nev: "Kiss Hanna",
   motto: "Olyan festmény, amit sehol máshol nem találsz — minden alkotás egyetlen példányban készül, kézzel, vászonra álmodva.",
 
-  // Rólam szöveg — 2 bekezdés, tegező, barátságos hangnem
+  // Rólam szöveg — 1 rövid bekezdés, tegező, barátságos hangnem
   eletrajz: [
-    "Évek óta festek nap mint nap, és minden vászon egy új történetet mesél el. Nem gyártok sorozatokat: minden alkotásom egyedi, megismételhetetlen darab, amit egyszer festek meg — és utána soha többé. Amit tőlem kapsz, azt senki más nem akaszthatja a saját falára.",
-    "Minőségi alapanyagokkal dolgozom, hogy a színek évek múlva is olyan élénkek maradjanak, mint az első napon. Minden megvásárolt festményhez aláírt eredetiségigazolást és gondozási útmutatót adok — hogy biztos lehess benne: igazi, egyedi művet választottál."
+    "Évek óta festek nap mint nap. Amit a vászonra viszek, mindig egy adott pillanat ihlete: egy hangulat, egy szín, egy történet. A célom egyszerű — hogy amit festek, azt érezd is, amikor ránézel."
   ],
 
   // Bizalom-építő statisztikák a hero szekcióban

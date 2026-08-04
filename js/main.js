@@ -76,7 +76,6 @@
     // hogy a kézírásos stílus megmaradjon.
     setText("heroMotto", MUVESZ.motto);
     setText("aboutBio1", MUVESZ.eletrajz && MUVESZ.eletrajz[0]);
-    setText("aboutBio2", MUVESZ.eletrajz && MUVESZ.eletrajz[1]);
 
     // Hero festmény kép
     const heroMedia = document.getElementById("heroMedia");
