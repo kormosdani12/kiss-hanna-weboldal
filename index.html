@@ -1,248 +1,70 @@
 <!DOCTYPE html>
 <html lang="hu">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Kiss Hanna — Eredeti festmények, amelyek egyedivé teszik az otthonod</title>
-  <meta name="description" content="Kézzel festett, egyedi alkotások — minden darab megismételhetetlen. Fedezd fel a galériát, vagy rendelj egyedi festményt az otthonodba aláírt eredetiségigazolással." />
-  <meta name="author" content="Kiss Hanna" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Kiss Hanna — Eredeti festmények, amelyek egyedivé teszik az otthonod" />
-  <meta property="og:description" content="Kézzel festett, egyedi alkotások — minden darab megismételhetetlen. Fedezd fel a galériát, vagy rendelj egyedi festményt." />
-  <meta property="og:image" content="images/paintings/festmeny-09.jpg" />
-  <meta property="og:locale" content="hu_HU" />
-
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2320241A'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='%23F2EAD6' font-family='Georgia,serif' font-style='italic'>k</text></svg>" />
-
-  <!-- Google Fonts: Ibarra Real Nova (display) + Work Sans (body) + Courier Prime (pigmentkódok) + Caveat (kézírásos akcentus) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova:ital,wght@0,400..700;1,400..700&family=Work+Sans:wght@300;400;500;600&family=Courier+Prime:wght@400;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="css/style.css" />
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiss Hanna festőművész, Cegléd: eredeti festmények</title>
+<meta name="description" content="Kézzel festett képek Ceglédről. Nézz körül a 3D kiállítóteremben, vedd le a festményeket a falról, és forgasd körbe őket.">
+<meta name="author" content="Kiss Hanna">
+<link rel="canonical" href="http://hannartist.hu/"><meta property="og:type" content="website"><meta property="og:locale" content="hu_HU"><meta property="og:url" content="http://hannartist.hu/">
+<meta property="og:title" content="Kiss Hanna festőművész: A fal, ami rólad szól."><meta property="og:description" content="Kézzel festett képek Ceglédről. Nézz körül a 3D kiállítóteremben, és forgasd körbe a festményeket.">
+<meta property="og:image" content="http://hannartist.hu/megosztas.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2320241A'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='%23F2EAD6' font-family='Georgia,serif' font-style='italic'>k</text></svg>">
+<link rel="stylesheet" href="oldal-VFKRZREY.css">
 </head>
 <body>
-  <!-- Filmszemcse textúra -->
-  <div class="grain" aria-hidden="true"></div>
-
-  <!-- ============ NAV ============ -->
-  <header class="nav" id="nav">
-    <div class="container nav__inner">
-      <a href="#hero" class="nav__brand" aria-label="Kiss Hanna — vissza a tetejére">
-        <img src="images/logo.png" alt="Kiss Hanna" width="489" height="189" />
-      </a>
-
-      <button class="nav__toggle" id="navToggle" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="navMenu">
-        <span></span><span></span>
-      </button>
-
-      <nav class="nav__menu" id="navMenu" aria-label="Fő navigáció">
-        <a href="#rolam" class="nav__link nav__link--rolam"><span class="nav__link-swatch"></span> Rólam</a>
-        <a href="#galeria" class="nav__link nav__link--galeria"><span class="nav__link-swatch"></span> Galéria</a>
-        <a href="https://www.instagram.com/hanna.kiss_000/" target="_blank" rel="noopener" class="nav__link nav__link--kapcsolat" data-ig-link><span class="nav__link-swatch"></span> Instagram</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="hero">
-      <div class="container hero__inner">
-        <div class="hero__text">
-          <p class="hero__eyebrow reveal"><span class="tick"></span> Kortárs festőművész — Cegléd</p>
-          <h1 class="hero__title reveal" id="heroNev">A fal, ami<br /><em>rólad</em> szól.</h1>
-          <div class="hero__lead reveal">
-            <p class="hero__motto" id="heroMotto">A csend és a fény festője — ahol a szín érzelemmé válik.</p>
-            <div class="hero__actions">
-              <a href="#galeria" class="btn btn--primary btn--magnetic">Galéria felfedezése</a>
-              <a href="https://www.instagram.com/hanna.kiss_000/" target="_blank" rel="noopener" class="btn btn--text" data-ig-link>Írj Instagramon</a>
-            </div>
-            <ul class="hero__stats reveal" id="heroStats" aria-label="Számokban"></ul>
-          </div>
-        </div>
-
-        <div class="hero__frame">
-          <figure class="hero__media reveal-mask" id="heroMedia">
-            <!-- kép JS-ből -->
-          </figure>
-          <p class="hero__label" id="heroLabel"><!-- cím · technika JS-ből --></p>
-          <span class="hero__stamp">Egyedi<br />kézzel<br />festve</span>
-        </div>
-      </div>
-
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee__track">
-          <span>Eredeti festmények</span><span class="marquee__sep">✦</span>
-          <span>Olaj vászon</span><span class="marquee__sep">✦</span>
-          <span>Akril</span><span class="marquee__sep">✦</span>
-          <span>Vegyes technika</span><span class="marquee__sep">✦</span>
-          <span>Egyedi megrendelés</span><span class="marquee__sep">✦</span>
-          <span>Eredeti festmények</span><span class="marquee__sep">✦</span>
-          <span>Olaj vászon</span><span class="marquee__sep">✦</span>
-          <span>Akril</span><span class="marquee__sep">✦</span>
-          <span>Vegyes technika</span><span class="marquee__sep">✦</span>
-          <span>Egyedi megrendelés</span><span class="marquee__sep">✦</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ RÓLAM ============ -->
-    <section class="about" id="rolam">
-      <div class="container about__inner">
-        <div class="about__head">
-          <span class="pigment-chip reveal"><span class="pigment-chip__swatch" style="background:#9C7A45"></span><span class="pigment-chip__code">PBr7 · Alapozás</span></span>
-          <p class="section__eyebrow reveal">Rólam</p>
-          <h2 class="section__title reveal">A festészet számomra<br /><em>beszélt nyelv.</em></h2>
-        </div>
-
-        <figure class="about__media reveal-mask">
-          <img src="images/portrait.jpg" alt="Kiss Hanna festőművész portréja" width="487" height="608" loading="lazy" />
-          <figcaption class="about__sig">Kiss Hanna</figcaption>
-          <svg class="about__scribble" viewBox="0 0 160 160" aria-hidden="true">
-            <path d="M8,120 C40,30 130,20 152,80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
-          </svg>
-        </figure>
-
-        <div class="about__text">
-          <p class="about__intro reveal" id="aboutBio1">
-            Kiss Hanna vagyok, festőművész. Munkáimban a természet nyugalmát és a
-            hétköznapok apró, mégis jelentős pillanatait keresem.
-          </p>
-          <a href="#galeria" class="link-arrow reveal">Alkotások megtekintése</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ GALÉRIA ============ -->
-    <section class="gallery" id="galeria">
-      <div class="container">
-        <div class="gallery__head">
-          <div class="section__head">
-            <span class="pigment-chip reveal"><span class="pigment-chip__swatch" style="background:#6B7A4C"></span><span class="pigment-chip__code">PG18 · Tár</span></span>
-            <p class="section__eyebrow reveal">Galéria</p>
-            <h2 class="section__title reveal">Válogatott <em>alkotások</em></h2>
-          </div>
-          <div class="gallery__filters reveal" id="galleryFilters" role="group" aria-label="Szűrés státusz szerint">
-            <button class="filter is-active" data-filter="mind">Mind</button>
-            <button class="filter" data-filter="elado">Eladó</button>
-            <button class="filter" data-filter="elkelt">Elkelt</button>
-          </div>
-        </div>
-
-        <div class="gallery__grid" id="galleryGrid">
-          <!-- Kártyák JS-ből (gallery.js) -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ KERÁMIA TEASER ============ -->
-    <section class="ceramic-teaser">
-      <div class="container ceramic-teaser__inner">
-        <div class="ceramic-teaser__icon reveal" aria-hidden="true">
-          <svg viewBox="0 0 140 140">
-            <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="2" />
-            <circle cx="70" cy="70" r="38" fill="none" stroke="currentColor" stroke-width="1.6" />
-            <path d="M38,52 C55,40 85,40 102,55" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
-          </svg>
-        </div>
-        <div class="ceramic-teaser__text">
-          <span class="pigment-chip reveal"><span class="pigment-chip__swatch" style="background:#B5764A"></span><span class="pigment-chip__code">PBr24 · Agyag</span></span>
-          <h2 class="ceramic-teaser__title reveal">Hamarosan: <em>egyedi kerámia ajándékok</em></h2>
-          <p class="reveal">
-            Kézzel festett tányérok, amelyekre saját szöveget vagy képet kérhetsz —
-            tökéletes, személyre szabott ajándék bárkinek, aki megérdemli.
-            Egyedi megrendelésre készülnek majd, hamarosan elérhetők lesznek.
-          </p>
-          <a href="https://www.instagram.com/hanna.kiss_000/" target="_blank" rel="noopener" class="link-arrow reveal" data-ig-link>Jelezd Instagramon az érdeklődésed</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CTA BANNER ============ -->
-    <section class="cta-banner">
-      <div class="container cta-banner__inner">
-        <p class="cta-banner__eyebrow">Csak néhány új alkotás készül el havonta</p>
-        <h2 class="cta-banner__title">Legyen a tiéd egy <span class="script">egyedi</span> mesterdarab.</h2>
-        <a href="#galeria" class="btn btn--light">Galéria böngészése</a>
-      </div>
-    </section>
-
-    <!-- ============ KAPCSOLAT ============ -->
-    <section class="contact" id="kapcsolat">
-      <div class="container contact__inner">
-        <span class="pigment-chip pigment-chip--light reveal"><span class="pigment-chip__swatch" style="background:#B5502E"></span><span class="pigment-chip__code">PR101 · Üzenet</span></span>
-        <p class="section__eyebrow reveal">Kapcsolat</p>
-        <h2 class="section__title reveal">Vigyél haza egy<br /><em>eredeti darabot.</em></h2>
-        <p class="contact__lead reveal">
-          Megtetszett egy festmény, vagy egyedi alkotást szeretnél? Írj bátran
-          Instagramon — személyesen válaszolok, és segítek megtalálni a
-          tökéletes darabot az otthonodba.
-        </p>
-        <a href="https://www.instagram.com/hanna.kiss_000/" target="_blank" rel="noopener" class="btn btn--light btn--instagram reveal" data-ig-link>
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
-          Írj Instagramon
-        </a>
-        <ul class="contact__trust reveal">
-          <li>Válasz általában 24 órán belül</li>
-          <li>Aláírt eredetiségigazolással</li>
-          <li>Ingyenes konzultáció egyedi mérethez</li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__cta">
-        <ul class="footer__social" id="footerSocial" aria-label="Közösségi média"></ul>
-      </div>
-      <a href="#hero" class="footer__wordmark" aria-label="Kiss Hanna — vissza a tetejére">
-        <img src="images/logo.png" alt="Kiss Hanna" width="489" height="189" />
-      </a>
-      <div class="footer__bar">
-        <span class="footer__role">Festőművész · Cegléd</span>
-        <p class="footer__copy">&copy; <span id="year"></span> Kiss Hanna. Minden jog fenntartva.</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ============ LIGHTBOX / RÉSZLETES NÉZET ============ -->
-  <div class="lightbox" id="lightbox" aria-hidden="true">
-    <div class="lightbox__overlay" data-close></div>
-    <div class="lightbox__dialog" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
-      <button class="lightbox__close" id="lbClose" data-close aria-label="Bezárás">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18"/></svg>
-      </button>
-      <figure class="lightbox__media">
-        <img id="lbImg" src="" alt="" />
-      </figure>
-      <div class="lightbox__info">
-        <div class="lightbox__tags">
-          <span class="badge" id="lbStatus"></span>
-          <span class="pigment-chip"><span class="pigment-chip__swatch" id="lbSwatch"></span><span class="pigment-chip__code" id="lbPigmentCode"></span></span>
-        </div>
-        <h3 class="lightbox__title" id="lbTitle"></h3>
-        <p class="lightbox__desc" id="lbDesc"></p>
-        <dl class="lightbox__meta">
-          <div><dt>Méret</dt><dd id="lbSize"></dd></div>
-          <div><dt>Technika</dt><dd id="lbTech"></dd></div>
-          <div><dt>Év</dt><dd id="lbYear"></dd></div>
-          <div><dt>Ár</dt><dd id="lbPrice">Ár egyeztetés szerint</dd></div>
-        </dl>
-        <button class="btn btn--primary btn--block" id="lbInquire">Érdeklődöm Instagramon</button>
-      </div>
-    </div>
+<a class="ugras" href="#jegyzek">Ugrás a festmények listájához</a>
+<header class="fej">
+  <a href="#terem" class="fej__logo" aria-label="Kiss Hanna, vissza a terembe"><span class="logo"></span></a>
+  <nav aria-label="Fő navigáció"><a href="#jegyzek">Festmények</a><a href="#rolam">Rólam</a><a href="#keramia">Kerámia</a><a href="#kapcsolat">Kapcsolat</a></nav>
+</header>
+<main>
+<section class="terem" id="terem" aria-label="3D kiállítóterem">
+  <h1 class="rejtett">Kiss Hanna festőművész. A fal, ami rólad szól.</h1>
+  <canvas id="vaszon" tabindex="0" aria-label="Körbeforgatható kiállítóterem kilenc festménnyel. A bal és jobb nyíllal fordulhatsz, Enterrel leveheted a festményt a falról."></canvas>
+  <div class="terem__also">
+    <div class="falszin" role="radiogroup" aria-labelledby="fsz"><span id="fsz">Milyen színű a falad?</span><div class="falszin__sor"></div></div>
+    <div class="felirat" aria-live="polite"><div class="felirat__ter"></div></div>
+    <div class="alaprajz"><button data-l="-1" aria-label="Fordulj balra"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><svg class="rajz" viewBox="-60 -60 120 120" role="img" aria-label="A terem alaprajza"></svg><button data-l="1" aria-label="Fordulj jobbra"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
   </div>
+</section>
 
-  <!-- App scriptek — a main.js előbb fut, mint a gallery.js, mert a
-       galéria-kártyák a window.attachTilt / window.observeReveals
-       globálokat használják rendereléskor. -->
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/gallery.js"></script>
-</body>
-</html>
+<section class="jegyzek" id="jegyzek">
+  <div class="jegyzek__fej"><h2>Mind a kilenc festmény</h2>
+  <div class="szuro" role="group" aria-label="Szűrés"><button aria-pressed="true" data-s="mind">Mind</button><button aria-pressed="false" data-s="elado">Eladó</button><button aria-pressed="false" data-s="elkelt">Elkelt</button></div></div>
+  <ul class="fal"></ul>
+</section>
+
+<section class="rolam" id="rolam">
+  <figure class="rolam__munka"><img data-kep="munka" alt="Kiss Hanna nagyméretű falfestményen dolgozik, ecsettel a kezében" width="447" height="302"></figure>
+  <div class="rolam__szoveg">
+    <h2>Évek óta festek, nap mint nap.</h2>
+    <p class="nagy">Amit a vászonra viszek, mindig egy adott pillanat ihlete: egy hangulat, egy szín, egy történet. A célom egyszerű: hogy amit festek, azt érezd is, amikor ránézel.</p>
+    <p>Több mint hat éve festek, Cegléden. Minden képem kézzel készül, és aláírt eredetiségigazolást adok hozzá.</p>
+  </div>
+  <figure class="rolam__portre"><img data-kep="portre" alt="Kiss Hanna festőművész portréja" width="487" height="608" loading="lazy"></figure>
+</section>
+
+<section class="keramia" id="keramia">
+  <canvas id="tanyer" aria-label="Forgatható kerámiatányér a saját szövegeddel"></canvas>
+  <div class="keramia__szoveg">
+    <h2>Hamarosan: tányér, a te szavaiddal</h2>
+    <p>Kézzel festett tányérok saját szöveggel vagy képpel, ajándékba. Még készülnek, de a feliratot már most kipróbálhatod. A minta itt csak szemléltetés.</p>
+    <label for="tszoveg">A te szöveged</label>
+    <input id="tszoveg" maxlength="48" placeholder="Nagyi vasárnapi pitéje" autocomplete="off">
+    <fieldset class="maz"><legend>A perem színe</legend>
+      <label><input type="radio" name="maz" value="zold" checked><span style="--c:#6B7A4C"></span>Földzöld</label>
+      <label><input type="radio" name="maz" value="voros"><span style="--c:#B5502E"></span>Vasoxid</label>
+      <label><input type="radio" name="maz" value="okker"><span style="--c:#9C7A45"></span>Okker</label></fieldset>
+    <a class="gomb gomb--vonal" data-ig>Szólj, ha kérnél egyet</a>
+  </div>
+</section>
+
+<section class="kapcsolat" id="kapcsolat">
+  <h2>Vigyél haza egy eredeti darabot.</h2>
+  <div><p>Megtetszett egy festmény, vagy egyedi alkotást szeretnél? Írj bátran Instagramon. Személyesen válaszolok, általában 24 órán belül, és az egyedi méretről ingyen egyeztetünk.</p>
+  <a class="gomb" data-ig>Írj Instagramon</a></div>
+</section>
+</main>
+<footer class="lab"><span class="logo"></span><p>Festőművész, Cegléd</p><p>© <span id="ev"></span> Kiss Hanna. Minden jog fenntartva.</p></footer>
+<script src="oldal-Q2FFFFKB.js"></script>
+</body></html>

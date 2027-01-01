@@ -1,0 +1,13 @@
+@import '../../assets/fonts/fonts.css';
+:root{--serif:"Ibarra Real Nova",Georgia,serif;--sans:"Work Sans",system-ui,sans-serif;--kez:"Caveat",cursive;--ki:cubic-bezier(.19,1,.22,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,canvas{display:block;max-width:100%}a{color:inherit}button,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}ul{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+.rejtett{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+[hidden]{display:none!important}
+h2:focus{outline:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiss Hanna festőművész: Körterem</title>
+<meta name="description" content="Kézzel festett képek Ceglédről. Nézz körül a 3D kiállítóteremben, vedd le a festményeket a falról, és forgasd körbe őket.">
+<meta name="author" content="Kiss Hanna">
+<!--META-->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2320241A'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='%23F2EAD6' font-family='Georgia,serif' font-style='italic'>k</text></svg>">
+<!--CSS-->
+</head>
+<body>
+<a class="ugras" href="#jegyzek">Ugrás a festmények listájához</a>
+<header class="fej">
+  <a href="#terem" class="fej__logo" aria-label="Kiss Hanna, vissza a terembe"><span class="logo"></span></a>
+  <nav aria-label="Fő navigáció"><a href="#jegyzek">Festmények</a><a href="#rolam">Rólam</a><a href="#keramia">Kerámia</a><a href="#kapcsolat">Kapcsolat</a></nav>
+</header>
+<main>
+<section class="terem" id="terem" aria-label="3D kiállítóterem">
+  <h1 class="rejtett">Kiss Hanna festőművész. A fal, ami rólad szól.</h1>
+  <canvas id="vaszon" tabindex="0" aria-label="Körbeforgatható kiállítóterem kilenc festménnyel. A bal és jobb nyíllal fordulhatsz, Enterrel leveheted a festményt a falról."></canvas>
+  <div class="terem__also">
+    <div class="falszin" role="radiogroup" aria-labelledby="fsz"><span id="fsz">Milyen színű a falad?</span><div class="falszin__sor"></div></div>
+    <div class="felirat" aria-live="polite"><div class="felirat__ter"></div></div>
+    <div class="alaprajz"><button data-l="-1" aria-label="Fordulj balra"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><svg class="rajz" viewBox="-60 -60 120 120" role="img" aria-label="A terem alaprajza"></svg><button data-l="1" aria-label="Fordulj jobbra"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+</section>
+
+<section class="jegyzek" id="jegyzek">
+  <div class="jegyzek__fej"><h2>Mind a kilenc festmény</h2>
+  <div class="szuro" role="group" aria-label="Szűrés"><button aria-pressed="true" data-s="mind">Mind</button><button aria-pressed="false" data-s="elado">Eladó</button><button aria-pressed="false" data-s="elkelt">Elkelt</button></div></div>
+  <ul class="fal"></ul>
+</section>
+
+<section class="rolam" id="rolam">
+  <figure class="rolam__munka"><img data-kep="munka" alt="Kiss Hanna nagyméretű falfestményen dolgozik, ecsettel a kezében" width="447" height="302"></figure>
+  <div class="rolam__szoveg">
+    <h2>Évek óta festek, nap mint nap.</h2>
+    <p class="nagy">Amit a vászonra viszek, mindig egy adott pillanat ihlete: egy hangulat, egy szín, egy történet. A célom egyszerű: hogy amit festek, azt érezd is, amikor ránézel.</p>
+    <p>Több mint hat éve festek, Cegléden. Minden képem kézzel készül, és aláírt eredetiségigazolást adok hozzá.</p>
+  </div>
+  <figure class="rolam__portre"><img data-kep="portre" alt="Kiss Hanna festőművész portréja" width="487" height="608" loading="lazy"></figure>
+</section>
+
+<section class="keramia" id="keramia">
+  <canvas id="tanyer" aria-label="Forgatható kerámiatányér a saját szövegeddel"></canvas>
+  <div class="keramia__szoveg">
+    <h2>Hamarosan: tányér, a te szavaiddal</h2>
+    <p>Kézzel festett tányérok saját szöveggel vagy képpel, ajándékba. Még készülnek, de a feliratot már most kipróbálhatod. A minta itt csak szemléltetés.</p>
+    <label for="tszoveg">A te szöveged</label>
+    <input id="tszoveg" maxlength="48" placeholder="Nagyi vasárnapi pitéje" autocomplete="off">
+    <fieldset class="maz"><legend>A perem színe</legend>
+      <label><input type="radio" name="maz" value="zold" checked><span style="--c:#6B7A4C"></span>Földzöld</label>
+      <label><input type="radio" name="maz" value="voros"><span style="--c:#B5502E"></span>Vasoxid</label>
+      <label><input type="radio" name="maz" value="okker"><span style="--c:#9C7A45"></span>Okker</label></fieldset>
+    <a class="gomb gomb--vonal" data-ig>Szólj, ha kérnél egyet</a>
+  </div>
+</section>
+
+<section class="kapcsolat" id="kapcsolat">
+  <h2>Vigyél haza egy eredeti darabot.</h2>
+  <div><p>Megtetszett egy festmény, vagy egyedi alkotást szeretnél? Írj bátran Instagramon. Személyesen válaszolok, általában 24 órán belül, és az egyedi méretről ingyen egyeztetünk.</p>
+  <a class="gomb" data-ig>Írj Instagramon</a></div>
+</section>
+</main>
+<footer class="lab"><span class="logo"></span><p>Festőművész, Cegléd</p><p>© <span id="ev"></span> Kiss Hanna. Minden jog fenntartva.</p></footer>
+<!--JS-->
+</body></html>
