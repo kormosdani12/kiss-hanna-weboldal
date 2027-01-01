@@ -1,7 +1,7 @@
 // A választott „Körterem” feltölthető változata a kesz/ mappába: külön kép-, betű-, stílus- és scriptfájlokkal.
 import { build } from 'esbuild';
 import { readFile, writeFile, copyFile, rm } from 'node:fs/promises';
-const CIM = 'http://hannartist.hu/';
+const CIM = 'https://hannartist.hu/';
 await rm('kesz', { recursive: true, force: true });
 const r = await build({ entryPoints: { oldal: 'src/a/main.js' }, bundle: true, minify: true, outdir: 'kesz', format: 'iife', target: 'es2020', charset: 'utf8', metafile: true,
   entryNames: '[name]-[hash]', assetNames: 'assets/[name]-[hash]', loader: { '.jpg': 'file', '.png': 'file', '.woff2': 'file' } });
